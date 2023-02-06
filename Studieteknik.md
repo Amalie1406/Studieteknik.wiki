@@ -6,3 +6,5 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 
 [Headers ](https://github.com/Amalie1406/Studieteknik/wiki/Header)
 
+[Links](https://github.com/Amalie1406/Studieteknik/wiki/Links)
+
