@@ -4,3 +4,5 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 
 [Italics and Bold ](https://github.com/Amalie1406/Studieteknik/wiki/Italics-and-bold)
 
+[Headers ](https://github.com/Amalie1406/Studieteknik/wiki/Header)
+
