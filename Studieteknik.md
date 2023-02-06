@@ -11,3 +11,5 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 [Images](https://github.com/Amalie1406/Studieteknik/wiki/Images)
 
 [Lists](https://github.com/Amalie1406/Studieteknik/wiki/Lists)
+
+[Paragraphs](https://github.com/Amalie1406/Studieteknik/wiki/Paragraphs)
