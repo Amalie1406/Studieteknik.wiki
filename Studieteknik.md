@@ -22,5 +22,6 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 
 [Wireframe](https://github.com/Amalie1406/Studieteknik/wiki/Wireframe)
 
-[Mock up ](https://github.com/Amalie1406/Studieteknik/wiki/Mock-up)
+[Mock up ](https://github.com/Amalie1406/Studieteknik/wiki/Mock-up)¨
+
 [Use case beskrivelse](https://github.com/Amalie1406/Studieteknik/wiki/Use-Case-beskrivelse)
