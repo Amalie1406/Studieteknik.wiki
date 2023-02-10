@@ -15,3 +15,7 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 [Quotes](https://github.com/Amalie1406/Studieteknik/wiki/Quotes)
 
 [Paragraphs](https://github.com/Amalie1406/Studieteknik/wiki/Paragraphs)
+
+
+
+[Use case diagram](https://github.com/Amalie1406/Studieteknik/wiki/Usecase-diagram-UML)
