@@ -19,3 +19,5 @@ Markdown: [Tutorial ](https://github.com/Amalie1406/Studieteknik/wiki/Tutorial)
 
 
 [Use case diagram](https://github.com/Amalie1406/Studieteknik/wiki/Usecase-diagram-UML)
+
+[Wireframe](https://github.com/Amalie1406/Studieteknik/wiki/Wireframe)
